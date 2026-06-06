@@ -1,0 +1,25 @@
+<app-search-bar (search)="searchMovies($event)"></app-search-bar>
+
+<div class="movie-slider mt-4">
+  <h4>Films</h4>
+  <div class="slider-container">
+    <div class="movie-card" *ngFor="let movie of movies">
+      <img
+        [src]="'https://image.tmdb.org/t/p/w300' + movie.poster_path"
+        [alt]="movie.title"
+      />
+      <div class="movie-info">
+        <h6>{{ movie.title }}</h6>
+        <p>{{ movie.release_date | date:'yyyy' }}</p>
+        <div class="buttons">
+          <button class="btn btn-primary btn-sm" (click)="viewDetails(movie.id)">
+            Détails
+          </button>
+          <button class="btn btn-danger btn-sm" (click)="addToFavorites(movie)">
+             Favori
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

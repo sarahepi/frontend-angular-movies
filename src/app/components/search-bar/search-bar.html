@@ -1,0 +1,21 @@
+<nav class="navbar">
+  <div class="navbar-left">
+    <h2 class="logo">MyMovies</h2>
+  </div>
+  <div class="navbar-center">
+    <input
+      type="text"
+      [(ngModel)]="query"
+      placeholder="Search movies..."
+      (keyup.enter)="onSearchClick()"
+      class="search-input"
+    />
+    <button (click)="onSearchClick()" class="search-button">
+      🔍
+    </button>
+  </div>
+  <div class="navbar-right">
+    <button class="nav-btn">Favorites </button>
+    <button class="nav-btn">Profile</button>
+  </div>
+</nav>

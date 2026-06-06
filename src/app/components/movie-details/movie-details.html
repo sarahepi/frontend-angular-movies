@@ -1,0 +1,16 @@
+<div *ngIf="movie" class="movie-details-container">
+  <div class="movie-card">
+    <img
+      class="movie-poster"
+      [src]="'https://image.tmdb.org/t/p/w500' + movie.poster_path"
+      [alt]="movie.title"
+    />
+    <div class="movie-info">
+      <h2 class="movie-title">{{ movie.title }}</h2>
+      <p><strong>Release Date:</strong> {{ movie.release_date }}</p>
+      <p><strong>Rating:</strong> {{ movie.vote_average }} ⭐</p>
+      <p class="movie-overview">{{ movie.overview }}</p>
+      <button class="btn btn-back" routerLink="/">← Back to List</button>
+    </div>
+  </div>
+</div>

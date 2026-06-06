@@ -1,0 +1,58 @@
+.movie-details-container {
+  display: flex;
+  justify-content: center;
+  padding: 30px 20px;
+  background-color: #141414;
+  min-height: 80vh;
+  color: #fff;
+  font-family: 'Arial', sans-serif;
+}
+
+.movie-card {
+  display: flex;
+  gap: 20px;
+  max-width: 900px;
+  background-color: #1e1e1e;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+.movie-poster {
+  width: 300px;
+  object-fit: cover;
+}
+
+.movie-info {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.movie-title {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #e50914; /* rouge Netflix */
+}
+
+.movie-overview {
+  margin: 15px 0;
+  line-height: 1.5;
+  color: #ccc;
+}
+
+.btn-back {
+  align-self: flex-start;
+  padding: 8px 15px;
+  border-radius: 5px;
+  border: none;
+  background-color: #e50914;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s;
+  text-decoration: none;
+}
+
+.btn-back:hover {
+  background-color: #b00610;
+}
