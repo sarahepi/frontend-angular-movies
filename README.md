@@ -57,3 +57,16 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+## ⚠️ Configuration requise
+
+Avant d’exécuter le projet, il est nécessaire d’ajouter une clé API dans le fichier :
+
+
+src/app/movies.ts
+
+
+Ajoute ta clé API dans la variable prévue à cet effet, par exemple :
+
+```ts
+const API_KEY = "YOUR_API_KEY_HERE";
